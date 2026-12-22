@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>n-system | Android アプリ開発</title>
+  <style>
+    :root {
+      --primary: #1a73e8;
+      --text: #202124;
+      --subtext: #5f6368;
+      --bg: #f8f9fa;
+      --card: #ffffff;
+      --border: #dadce0;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      line-height: 1.6;
+    }
+    header {
+      background-color: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 1.5rem;
+      margin-bottom: 0.4rem;
+    }
+    header p {
+      color: var(--subtext);
+      font-size: 0.95rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    section {
+      margin-bottom: 2.5rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 2px solid var(--primary);
+      display: inline-block;
+    }
+    .app-card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+    }
+    .app-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+    .app-card p {
+      color: var(--subtext);
+      font-size: 0.92rem;
+      margin-bottom: 1rem;
+    }
+    .btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .btn:hover {
+      opacity: 0.9;
+    }
+    .info-box {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      font-size: 0.92rem;
+    }
+    .info-box a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    .info-box a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      color: var(--subtext);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      background-color: var(--card);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>n-system</h1>
+    <p>シンプルで実用的な Android アプリを開発・公開しています。</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>公開中のアプリ</h2>
+
+      <div class="app-card">
+        <h3>絶対湿度・環境評価（Absolute Humidity Checker）</h3>
+        <p>
+          気温と相対湿度から絶対湿度・露点・不快指数を計算し、乾燥対策やカビ・熱中症の目安をわかりやすく表示する環境チェックアプリです。
+        </p>
+        <a class="btn" href="https://google.com" target="_blank" rel="noopener noreferrer">
+          Google Play で見る
+        </a>
+      </div>
+
+      <!-- 新しいアプリを追加する場合は、上の <div class="app-card">...</div> をコピーして増やせます -->
+    </section>
+
+    <section>
+      <h2>サポート・ポリシー</h2>
+      <div class="info-box">
+        <p style="margin-bottom: 0.6rem;">
+          アプリに関するご質問・不具合のご報告は、以下のメールアドレスまでご連絡ください。
+        </p>
+        <p style="margin-bottom: 0.8rem;">
+          <strong>お問い合わせ：</strong>
+          <a href="mailto:あなたのメールアドレス@gmail.com">あなたのメールアドレス@gmail.com</a>
+        </p>
+        <p>
+          <strong>プライバシーポリシー：</strong>
+          <a href="プライバシーポリシーのURL" target="_blank" rel="noopener noreferrer">プライバシーポリシーを確認する</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 n-system
+  </footer>
+
+</body>
+</html>
